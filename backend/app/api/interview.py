@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Depends
+from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
@@ -89,5 +89,10 @@ def evaluate(request: EvaluateInterviewRequest):
         questions=request.questions,
         answers=request.answers
     )
+        if len(request.questions) != len(request.answers):
+        raise HTTPException(
+            status_code=400,
+            detail="The number of questions and answers must match."
+        )
 
     return result
