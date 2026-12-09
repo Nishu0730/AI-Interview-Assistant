@@ -144,7 +144,7 @@ GEMINI_API_KEY=your_gemini_api_key
 **Nishchitha G R**
 
 - GitHub: https://github.com/Nishu0730
-- LinkedIn: https://linkedin.com/in/nishchithagr
+- LinkedIn: https://linkedin.com/in/nishchitha-gr-1100042a7/
 
 ## 📄 License
 
