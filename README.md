@@ -139,26 +139,12 @@ GEMINI_API_KEY=your_gemini_api_key
 - 🏢 Company-specific interview modes
 - ☁️ Cloud deployment with CI/CD
 
-## 📸 Screenshots
-
-### Home Page
-*(Add screenshot after deployment)*
-
-### Resume Analysis
-*(Add screenshot after deployment)*
-
-### Interview Session
-*(Add screenshot after deployment)*
-
-### AI Evaluation Report
-*(Add screenshot after deployment)*
-
 ## 👩‍💻 Author
 
 **Nishchitha G R**
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/your-profile
+- GitHub: https://github.com/Nishu0730
+- LinkedIn: https://linkedin.com/in/nishchithagr
 
 ## 📄 License
 
